@@ -80,7 +80,7 @@ export default {
     location: '台灣 台中',
     summary: [
       '我是 Gordon Hung，來自台灣台中的後端技術主任，自 2013 年起投入軟體開發，擁有 12 年以上經驗，專注於 .NET 後端開發，求職方向為 Senior Backend Developer。善於找出問題、分析問題、解決問題。',
-      '工作上曾主導事件驅動架構（EDA）串接多個第三方紀錄、導入 OpenTelemetry 建立分散式追蹤、日誌與指標，並負責專案移轉至 .NET 8 及升級至 .NET 10、MySQL 查詢與索引優化、補齊單元測試；也曾擔任 Lead SDE，管理9~12人。實務上使用過 SQL Server、MySQL、MariaDB、PostgreSQL、MongoDB、Redis、RabbitMQ 與 Kubernetes。',
+      '工作上曾主導事件驅動架構（EDA）串接多個第三方紀錄、導入 OpenTelemetry 建立分散式追蹤、日誌與指標，並負責將 .NET Framework 與 .NET Core 3.1 專案升級至 .NET 10，以及 MySQL 查詢與索引優化、補齊單元測試；也曾擔任 Lead SDE，管理9~12人。實務上使用過 SQL Server、MySQL、MariaDB、PostgreSQL、MongoDB、Redis、RabbitMQ 與 Kubernetes。',
       '我熱衷研究並實踐現代軟體架構與雲原生技術，習慣透過建立可執行的學習專案掌握新技術並分享知識：在 GitHub 公開維護 47 個 .NET 11 範例專案（sample-*），涵蓋架構設計、訊息佇列、快取、可觀測性與 .NET Aspire，皆附中英文說明，並以 GitHub Actions 自動建置與測試。',
     ],
     highlights: [
@@ -125,7 +125,6 @@ export default {
         bullets: [
           '擔任後端技術主任，管理 9–12 人。',
           '負責將專案從舊框架移轉至 .NET 8，並進行程式重構與 MySQL 查詢、索引優化。',
-          '將專案從 .NET 8 升級至 .NET 10。',
           '將 .NET Framework 專案轉移到 .NET 10。',
           '將 .NET Core 3.1 升級到 .NET 10。',
           '補齊單元測試，並以 Jaeger 進行效能監控。',
@@ -230,7 +229,7 @@ export default {
     location: 'Taichung, Taiwan',
     summary: [
       'I am Gordon Hung, a Backend Tech Lead from Taichung, Taiwan, with more than 12 years of software development experience since 2013. I focus on .NET back-end development and I am looking for a Senior Backend Developer role. I am good at identifying, analysing and solving problems.',
-      'At work I have led an event-driven architecture (EDA) that integrates records from multiple third parties, introduced OpenTelemetry for distributed tracing, logs and metrics, migrated projects to .NET 8 and then upgraded them to .NET 10, optimised MySQL queries and indexes and added unit tests. I also worked as a Lead SDE (管理9~12人). I have used SQL Server, MySQL, MariaDB, PostgreSQL, MongoDB, Redis, RabbitMQ and Kubernetes in production work.',
+      'At work I have led an event-driven architecture (EDA) that integrates records from multiple third parties, introduced OpenTelemetry for distributed tracing, logs and metrics, upgraded .NET Framework and .NET Core 3.1 projects to .NET 10, optimised MySQL queries and indexes and added unit tests. I also worked as a Lead SDE (管理9~12人). I have used SQL Server, MySQL, MariaDB, PostgreSQL, MongoDB, Redis, RabbitMQ and Kubernetes in production work.',
       'I am keen on putting modern software architecture and cloud-native technology into practice, and I learn new technology by building runnable sample projects and sharing them: I maintain 47 public .NET 11 sample projects (sample-*) on GitHub, covering architecture, messaging, caching, observability and .NET Aspire. Each has English and Chinese documentation and is built and tested with GitHub Actions.',
     ],
     highlights: [
@@ -276,7 +275,6 @@ export default {
         bullets: [
           'Manage 9–12 people as Backend Tech Lead.',
           'Migrated projects from a legacy framework to .NET 8, refactored code and optimised MySQL queries and indexes.',
-          'Upgraded projects from .NET 8 to .NET 10.',
           'Migrated .NET Framework projects to .NET 10.',
           'Upgraded from .NET Core 3.1 to .NET 10.',
           'Added unit tests and used Jaeger for performance monitoring.',
