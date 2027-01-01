@@ -35,7 +35,7 @@ git switch -c fix/issue-${input:issueNumber}
 ## 5. 驗證
 
 1. 執行 `npm run lint` 與 `npm run build`，兩者都必須通過。
-2. 執行 `npm run preview`，用 Playwright MCP 開啟 http://localhost:4173/gordon-resume/：
+2. 執行 `npm run preview`，用 Playwright MCP 開啟 http://localhost:4173/：
    - 截圖確認修改處在桌面（1366 寬）與手機（390 寬）都正常。
    - 切換中文／English，確認兩個語系的修改都正確。
    - 確認 console 沒有錯誤。

@@ -8,8 +8,8 @@ argument-hint: 'target=local 或 target=live'
 
 審查對象：**${input:target:local（本機 preview）或 live（線上網站）}**。
 
-- `local`：先執行 `npm run lint` 與 `npm run build`，再用 `npm run preview` 啟動，網址為 http://localhost:4173/gordon-resume/ 。
-- `live`：網址為 https://gordon-hung.github.io/gordon-resume/ 。
+- `local`：先執行 `npm run lint` 與 `npm run build`，再用 `npm run preview` 啟動，網址為 http://localhost:4173/ 。
+- `live`：網址為 https://gordon-hung.github.io/ 。
 
 這是**唯讀審查**：不要修改任何檔案、不要 commit。依 `.github/copilot-instructions.md` 的規則逐項檢查。
 
@@ -30,7 +30,7 @@ argument-hint: 'target=local 或 target=live'
 - [ ] 主視覺背景圖、圖示字型都有載入。
 - [ ] GitHub、LinkedIn、Email 連結正確。
 - [ ] console 沒有錯誤或警告。
-- [ ] 線上網站另外測試：在 `#certifications` 重新整理仍停在該區塊；直接開 `/gordon-resume/about` 會載入網站。
+- [ ] 線上網站另外測試：在 `#certifications` 重新整理仍停在該區塊；直接開 `/about` 會載入網站。
 
 ## 3. 回報
 

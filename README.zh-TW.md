@@ -27,7 +27,7 @@ npm run review:live     # 用 Playwright 審查線上網站，截圖存在 revie
 
 ## 部署
 
-每次 push 到 `master` 都會執行 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)，以 Vite 建置（`base: '/gordon-resume/'`）並發布到 GitHub Pages：https://gordon-hung.github.io/gordon-resume/
+每次 push 到 `master` 都會執行 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)，以 Vite 建置（`base: '/'`）並發布到 GitHub Pages：https://gordon-hung.github.io/
 
 ### 部署後自動審查
 
@@ -36,7 +36,7 @@ npm run review:live     # 用 Playwright 審查線上網站，截圖存在 revie
 | 步驟 | 檢查內容 |
 |---|---|
 | `npm run check:content`（[`scripts/check-content.mjs`](scripts/check-content.mjs)） | 網站檔案中沒有年齡、電話、身分證字號、住址、性別、兵役；Email 只有 `gordonhung1990@gmail.com`；不顯示目前公司名稱；`zh-TW` 與 `en` 的經歷、學歷、證照、專案項目與順序一致，條列與 tags 數量相同；「Event Source」、「管理9~12人」等原文保留；專案連結都指向 github.com/gordon-hung 且能開啟。 |
-| `npm run review:live`（[`scripts/review-live.mjs`](scripts/review-live.mjs)） | 用 Playwright 測線上網站，桌機（1366×900）與手機（390×844）各一輪：7 個區塊都有顯示、沒有橫向捲動、圖片／主視覺背景／圖示字型有載入、聯絡連結正確、中文 → English → 中文切換正常、console 沒有錯誤且資源都有載入、導覽列能捲到各區塊、在 `#certifications` 重新整理仍停在該區塊、直接開 `/gordon-resume/about` 會載入網站。 |
+| `npm run review:live`（[`scripts/review-live.mjs`](scripts/review-live.mjs)） | 用 Playwright 測線上網站，桌機（1366×900）與手機（390×844）各一輪：7 個區塊都有顯示、沒有橫向捲動、圖片／主視覺背景／圖示字型有載入、聯絡連結正確、中文 → English → 中文切換正常、console 沒有錯誤且資源都有載入、導覽列能捲到各區塊、在 `#certifications` 重新整理仍停在該區塊、直接開 `/about` 會載入網站。 |
 
 任何一項沒通過，workflow 就會失敗，job summary 會列出每一項結果。桌機與手機、中英文的全頁截圖會上傳為 `review-screenshots-<commit>` artifact，保留 30 天。用語、翻譯品質與畫面美觀仍需用 Copilot 的 `/review` prompt 或由人檢查。
 

@@ -1,6 +1,6 @@
 # Copilot 專案指令
 
-本 repo 是 Gordon Hung 的個人履歷網站（Vue 3 + Vite + Element Plus，中英雙語），部署於 https://gordon-hung.github.io/gordon-resume/ 。請依下列規則協助審查與維護。
+本 repo 是 Gordon Hung 的個人履歷網站（Vue 3 + Vite + Element Plus，中英雙語），部署於 https://gordon-hung.github.io/ 。請依下列規則協助審查與維護。
 
 ## 履歷內容規則（最重要）
 
@@ -21,7 +21,7 @@
 - 介面文字：`src/i18n/index.js`。
 - 各區塊元件：`src/components/`；組合頁面：`src/views/ResumePage.vue`。
 - 範本樣式：`public/assets/`（`main.css` 已有 `.timeline` 等全域類別，元件類別名稱要避開）。
-- Vite `base` 為 `/gordon-resume/`；push 到 `master` 會由 `.github/workflows/deploy-pages.yml` 部署到 GitHub Pages。
+- Vite `base` 為 `/`；push 到 `master` 會由 `.github/workflows/deploy-pages.yml` 部署到 GitHub Pages。
 
 ## Git 與安全
 
@@ -39,7 +39,7 @@
   npm run build
   ```
 
-- 畫面相關修改，用 `npm run preview` 啟動後，以 Playwright MCP 開啟 http://localhost:4173/gordon-resume/ 檢查：桌面與手機寬度、中英切換、console 沒有錯誤。
+- 畫面相關修改，用 `npm run preview` 啟動後，以 Playwright MCP 開啟 http://localhost:4173/ 檢查：桌面與手機寬度、中英切換、console 沒有錯誤。
 
 ## 協作方式
 

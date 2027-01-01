@@ -5,7 +5,7 @@
 import { appendFileSync, mkdirSync } from 'node:fs'
 import { chromium } from 'playwright'
 
-const SITE_URL = (process.argv[2] ?? process.env.SITE_URL ?? 'https://gordon-hung.github.io/gordon-resume/').replace(/\/?$/, '/')
+const SITE_URL = (process.argv[2] ?? process.env.SITE_URL ?? 'https://gordon-hung.github.io/').replace(/\/?$/, '/')
 const SHOTS = 'review-screenshots'
 const SECTIONS = ['home', 'about', 'experience', 'skills', 'projects', 'education', 'certifications']
 const EMAIL = 'gordonhung1990@gmail.com'

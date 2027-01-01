@@ -20,7 +20,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     env:
-      SITE_URL: https://gordon-hung.github.io/gordon-resume/
+      SITE_URL: https://gordon-hung.github.io/
     steps:
       # Check out the commit that was deployed, not whatever master points at now.
       - uses: actions/checkout@v7
