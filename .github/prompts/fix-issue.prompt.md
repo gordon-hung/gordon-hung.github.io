@@ -6,7 +6,7 @@ argument-hint: 'issueNumber=1'
 
 # 任務：處理一個 GitHub Issue 並開 PR
 
-你要處理本 repo（`gordon-hung/gordon-resume`）的 issue **#${input:issueNumber:要處理的 issue 編號}**。
+你要處理本 repo（`gordon-hung/gordon-hung.github.io`）的 issue **#${input:issueNumber:要處理的 issue 編號}**。
 
 請**嚴格依照下列順序**執行，不要跳步，並遵守 `.github/copilot-instructions.md` 的所有規則。
 
