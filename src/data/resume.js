@@ -73,13 +73,13 @@ const certifications = (text) =>
 export default {
   'zh-TW': {
     contact,
-    headline: 'Senior Software Development Engineer｜.NET 後端・雲原生',
-    title: 'Senior Software Development Engineer',
+    headline: '後端技術主任｜.NET 後端・雲原生',
+    title: '後端技術主任',
     target: 'Senior Backend Developer',
     yearsOfExperience: '12 年以上（2013 年 10 月起）',
     location: '台灣 台中',
     summary: [
-      '我是 Gordon Hung，來自台灣台中的 Senior Software Development Engineer，自 2013 年起投入軟體開發，擁有 12 年以上經驗，專注於 .NET 後端開發，求職方向為 Senior Backend Developer。善於找出問題、分析問題、解決問題。',
+      '我是 Gordon Hung，來自台灣台中的後端技術主任，自 2013 年起投入軟體開發，擁有 12 年以上經驗，專注於 .NET 後端開發，求職方向為 Senior Backend Developer。善於找出問題、分析問題、解決問題。',
       '工作上曾主導事件驅動架構（EDA）串接多個第三方紀錄、導入 OpenTelemetry 建立分散式追蹤、日誌與指標，並負責專案移轉至 .NET 8 及升級至 .NET 10、MySQL 查詢與索引優化、補齊單元測試；也曾擔任 Lead SDE，管理9~12人。實務上使用過 SQL Server、MySQL、MariaDB、PostgreSQL、MongoDB、Redis、RabbitMQ 與 Kubernetes。',
       '我熱衷研究並實踐現代軟體架構與雲原生技術，習慣透過建立可執行的學習專案掌握新技術並分享知識：在 GitHub 公開維護 47 個 .NET 11 範例專案（sample-*），涵蓋架構設計、訊息佇列、快取、可觀測性與 .NET Aspire，皆附中英文說明，並以 GitHub Actions 自動建置與測試。',
     ],
@@ -118,12 +118,15 @@ export default {
     experience: [
       {
         key: 'current',
-        title: 'Senior Software Development Engineer',
+        title: '後端技術主任',
         org: '軟體服務公司（100–500 人，名稱不公開）',
         date: '2024/11 – 至今',
+        note: '2026/07 升任，原職稱 Senior Software Development Engineer（2024/11 起）',
         bullets: [
           '負責將專案從舊框架移轉至 .NET 8，並進行程式重構與 MySQL 查詢、索引優化。',
           '將專案從 .NET 8 升級至 .NET 10。',
+          '將 .NET Framework 專案轉移到 .NET 10。',
+          '將 .NET Core 3.1 升級到 .NET 10。',
           '補齊單元測試，並以 Jaeger 進行效能監控。',
           '協助團隊進行 SQL 優化並提供技術指導。',
           '開發社區點餐系統，使用 Event Source 進行表單設計。',
@@ -219,13 +222,13 @@ export default {
   },
   en: {
     contact,
-    headline: 'Senior Software Development Engineer | .NET Back End · Cloud Native',
-    title: 'Senior Software Development Engineer',
+    headline: 'Backend Tech Lead | .NET Back End · Cloud Native',
+    title: 'Backend Tech Lead',
     target: 'Senior Backend Developer',
     yearsOfExperience: '12+ years (since October 2013)',
     location: 'Taichung, Taiwan',
     summary: [
-      'I am Gordon Hung, a Senior Software Development Engineer from Taichung, Taiwan, with more than 12 years of software development experience since 2013. I focus on .NET back-end development and I am looking for a Senior Backend Developer role. I am good at identifying, analysing and solving problems.',
+      'I am Gordon Hung, a Backend Tech Lead from Taichung, Taiwan, with more than 12 years of software development experience since 2013. I focus on .NET back-end development and I am looking for a Senior Backend Developer role. I am good at identifying, analysing and solving problems.',
       'At work I have led an event-driven architecture (EDA) that integrates records from multiple third parties, introduced OpenTelemetry for distributed tracing, logs and metrics, migrated projects to .NET 8 and then upgraded them to .NET 10, optimised MySQL queries and indexes and added unit tests. I also worked as a Lead SDE (管理9~12人). I have used SQL Server, MySQL, MariaDB, PostgreSQL, MongoDB, Redis, RabbitMQ and Kubernetes in production work.',
       'I am keen on putting modern software architecture and cloud-native technology into practice, and I learn new technology by building runnable sample projects and sharing them: I maintain 47 public .NET 11 sample projects (sample-*) on GitHub, covering architecture, messaging, caching, observability and .NET Aspire. Each has English and Chinese documentation and is built and tested with GitHub Actions.',
     ],
@@ -265,12 +268,15 @@ export default {
     experience: [
       {
         key: 'current',
-        title: 'Senior Software Development Engineer',
+        title: 'Backend Tech Lead',
         org: 'Software services company (100–500 employees; name withheld)',
         date: 'Nov 2024 – Present',
+        note: 'Promoted in Jul 2026; previously Senior Software Development Engineer (from Nov 2024)',
         bullets: [
           'Migrated projects from a legacy framework to .NET 8, refactored code and optimised MySQL queries and indexes.',
           'Upgraded projects from .NET 8 to .NET 10.',
+          'Migrated .NET Framework projects to .NET 10.',
+          'Upgraded from .NET Core 3.1 to .NET 10.',
           'Added unit tests and used Jaeger for performance monitoring.',
           'Helped the team optimise SQL and provided technical guidance.',
           'Built a community food-ordering system, using Event Source for form design.',

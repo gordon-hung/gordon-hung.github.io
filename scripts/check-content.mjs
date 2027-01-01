@@ -11,6 +11,11 @@ const CURRENT_EMPLOYER = {
   'zh-TW': '軟體服務公司（100–500 人，名稱不公開）',
   en: 'Software services company (100–500 employees; name withheld)',
 }
+// The current job title is translated, so each locale must match the wording Gordon confirmed.
+const CURRENT_TITLE = {
+  'zh-TW': '後端技術主任',
+  en: 'Backend Tech Lead',
+}
 const GITHUB_OWNER = 'https://github.com/gordon-hung'
 // Wording that must stay exactly as Gordon wrote it, in both locales.
 const REQUIRED_PHRASES = ['Event Source', '管理9~12人', '管理4人以下']
@@ -100,12 +105,14 @@ zh.experience.forEach((job, i) => {
   const where = `experience.${job.key}`
   check(`${where} 條列數一致`, job.bullets.length === other.bullets.length, `zh-TW ${job.bullets.length} 條、en ${other.bullets.length} 條`)
   check(`${where} tags 一致`, job.tags.join() === other.tags.join(), `zh-TW [${job.tags}]、en [${other.tags}]`)
-  check(`${where} 職稱一致`, job.title === other.title, `zh-TW「${job.title}」、en「${other.title}」`)
   // Company names stay in Chinese in both locales; only the current employer is described instead of named.
   if (job.key === 'current') {
+    check('目前職稱（zh-TW）', job.title === CURRENT_TITLE['zh-TW'], `title 是「${job.title}」`)
+    check('目前職稱（en）', other.title === CURRENT_TITLE.en, `title 是「${other.title}」`)
     check('目前公司不顯示名稱（zh-TW）', job.org === CURRENT_EMPLOYER['zh-TW'], `org 是「${job.org}」`)
     check('目前公司不顯示名稱（en）', other.org === CURRENT_EMPLOYER.en, `org 是「${other.org}」`)
   } else {
+    check(`${where} 職稱一致`, job.title === other.title, `zh-TW「${job.title}」、en「${other.title}」`)
     check(`${where} 公司名稱照中文原文`, job.org === other.org, `zh-TW「${job.org}」、en「${other.org}」`)
   }
 })
