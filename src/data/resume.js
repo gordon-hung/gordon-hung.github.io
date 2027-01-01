@@ -123,6 +123,7 @@ export default {
         date: '2024/11 – 至今',
         note: '2026/07 升任，原職稱 Senior Software Development Engineer（2024/11 起）',
         bullets: [
+          '擔任後端技術主任，管理 9–12 人。',
           '負責將專案從舊框架移轉至 .NET 8，並進行程式重構與 MySQL 查詢、索引優化。',
           '將專案從 .NET 8 升級至 .NET 10。',
           '將 .NET Framework 專案轉移到 .NET 10。',
@@ -273,6 +274,7 @@ export default {
         date: 'Nov 2024 – Present',
         note: 'Promoted in Jul 2026; previously Senior Software Development Engineer (from Nov 2024)',
         bullets: [
+          'Manage 9–12 people as Backend Tech Lead.',
           'Migrated projects from a legacy framework to .NET 8, refactored code and optimised MySQL queries and indexes.',
           'Upgraded projects from .NET 8 to .NET 10.',
           'Migrated .NET Framework projects to .NET 10.',
