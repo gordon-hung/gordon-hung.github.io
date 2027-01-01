@@ -135,7 +135,7 @@ for (const locale of [zh, en]) {
   for (const p of locale.projects) links.set(p.url, `projects.${p.key}`)
 }
 links.set(zh.contact.github, 'contact.github')
-links.set(`${zh.contact.github}?tab=repositories&q=ghlearning`, '查看全部專案')
+links.set(`${zh.contact.github}?tab=repositories&q=sample-`, '查看全部專案')
 
 for (const [url, name] of links) {
   check(`${name} 指向 gordon-hung`, url.startsWith(GITHUB_OWNER), `連結是 ${url}`)

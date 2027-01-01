@@ -47,7 +47,7 @@ const resume = useResume()
       </div>
       <p class="more">
         <a
-          :href="`${resume.contact.github}?tab=repositories&q=ghlearning`"
+          :href="`${resume.contact.github}?tab=repositories&q=sample-`"
           target="_blank"
           rel="noopener"
         >{{ t('projects.viewAll') }} →</a>

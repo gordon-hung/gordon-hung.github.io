@@ -5,7 +5,7 @@
 //   - Gordon's own answers and his 2025-09 104 resume (title, years of experience, work history,
 //     education, certifications, extra skills),
 //   - the GitHub profile README (github.com/gordon-hung/gordon-hung),
-//   - the public ghlearning-* repositories and their READMEs.
+//   - the public sample-* and learn-csharp repositories and their READMEs.
 // Deliberately left out at Gordon's request: age, phone, address, gender, military service,
 // and the name of the current employer.
 // Do not add companies, job titles, years of experience or figures that are not backed by a source.
@@ -42,7 +42,8 @@ const projectRepos = {
   otel: 'sample-opentelemetry',
   k8s: 'sample-kubernetes-client',
   mq: 'sample-masstransit-rabbitmq',
-  csharp: 'ghlearning-csharp',
+  snowflake: 'sample-snowflake-id',
+  csharp: 'learn-csharp',
 }
 
 const projectTags = {
@@ -53,14 +54,15 @@ const projectTags = {
   otel: ['OpenTelemetry', 'Jaeger', 'Tempo', 'Loki', 'Seq', 'Elasticsearch', 'Grafana'],
   k8s: ['Kubernetes', 'KubernetesClient', 'HPA', 'metrics-server'],
   mq: ['RabbitMQ', 'MassTransit', 'Retry', 'Fault<T>'],
+  snowflake: ['Minimal API', 'Vertical Slice', 'Snowflake', 'IdGen', 'GUID v7'],
   csharp: ['C#', 'LINQ', 'async', 'Architecture'],
 }
 
 const buildProjects = (text) =>
   Object.keys(projectRepos).map((key) => ({
     key,
-    name: key === 'aspire' ? 'ghlearning-aspire-*-sample' : projectRepos[key],
-    url: key === 'aspire' ? `${GITHUB}?tab=repositories&q=ghlearning-aspire` : repo(projectRepos[key]),
+    name: key === 'aspire' ? 'sample-aspire-*' : projectRepos[key],
+    url: key === 'aspire' ? `${GITHUB}?tab=repositories&q=sample-aspire` : repo(projectRepos[key]),
     tags: projectTags[key],
     ...text[key],
   }))
@@ -79,7 +81,7 @@ export default {
     summary: [
       '我是 Gordon Hung，來自台灣台中的 Senior Software Development Engineer，自 2013 年起投入軟體開發，擁有 12 年以上經驗，專注於 .NET 後端開發，求職方向為 Senior Backend Developer。善於找出問題、分析問題、解決問題。',
       '工作上曾主導事件驅動架構（EDA）串接多個第三方紀錄、導入 OpenTelemetry 建立分散式追蹤、日誌與指標，並負責專案移轉至 .NET 8 及升級至 .NET 10、MySQL 查詢與索引優化、補齊單元測試；也曾擔任 Lead SDE，管理9~12人。實務上使用過 SQL Server、MySQL、MariaDB、PostgreSQL、MongoDB、Redis、RabbitMQ 與 Kubernetes。',
-      '我熱衷研究並實踐現代軟體架構與雲原生技術，習慣透過建立可執行的學習專案掌握新技術並分享知識：在 GitHub 上公開維護超過 40 個 ghlearning 系列專案，多數已升級至 .NET 11，並以 GitHub Actions 進行建置與測試。',
+      '我熱衷研究並實踐現代軟體架構與雲原生技術，習慣透過建立可執行的學習專案掌握新技術並分享知識：在 GitHub 公開維護 47 個 .NET 11 範例專案（sample-*），涵蓋架構設計、訊息佇列、快取、可觀測性與 .NET Aspire，皆附中英文說明，並以 GitHub Actions 自動建置與測試。',
     ],
     highlights: [
       { title: '架構設計', text: '以 Clean Architecture、DDD（實體、值物件、聚合根、領域事件）與 CQRS 實作完整範例；CQRS 同時有 MediatR 版本，以及自建 handler 搭配 Scrutor decorator 處理記錄與追蹤的版本。' },
@@ -87,7 +89,7 @@ export default {
       { title: '雲原生', text: '以 .NET Aspire 編排 MongoDB、MySQL、PostgreSQL、RabbitMQ、NATS 與 Redis；以 Kubernetes 官方 C# client 管理 Deployment 擴縮、滾動重啟與 HPA；熟悉 Docker、Helm。' },
       { title: '可觀測性', text: '以 OpenTelemetry（OTLP）將 traces、logs、metrics 送至 Collector，再分送到 Jaeger、Tempo、Loki、Seq、Elasticsearch 與 Prometheus／Grafana；搭配 Serilog、NLog 與 Sentry。' },
       { title: '品質與交付', text: '以 xUnit 與 NSubstitute 撰寫單元測試，並以 GitHub Actions 自動建置、測試，產出覆蓋率與 JUnit 報告。' },
-      { title: '知識分享', text: '撰寫 33 章中英雙語 C# 學習筆記，從開發環境、基礎語法到 LINQ、非同步，以及三層式、Clean Architecture、DDD 與 Vertical Slice 架構比較。' },
+      { title: '知識分享', text: '撰寫 55 章中英雙語 C# 學習筆記，從零基礎到進階，涵蓋 LINQ、非同步、架構比較、ASP.NET Core、EF Core、測試與 Roslyn，各章附可執行範例，另有 12 個效能測試專案。' },
     ],
     skillGroupLabels: {
       languages: '語言與框架',
@@ -110,7 +112,8 @@ export default {
       otel: { title: 'OpenTelemetry 可觀測性平台', description: '以 Docker Compose 建立 OpenTelemetry Collector，將 traces 分送 Jaeger／Tempo，logs 分送 Seq／Loki／Fluent Bit／Elasticsearch，並以 Grafana、Prometheus、cAdvisor 監控。' },
       k8s: { title: 'Kubernetes 管理 API', description: '以 Kubernetes 官方 C# client 列出 namespace 與 pod、讀取 node／pod 指標，並對 Deployment 擴縮、滾動重啟及建立或刪除 HPA。' },
       mq: { title: 'MassTransit + RabbitMQ 訊息模式', description: 'direct、fanout、topic 交換器、request/response，以及遞增重試後由 Fault<T> consumer 處理失敗訊息。' },
-      csharp: { title: 'C# 學習筆記（33 章）', description: '中英雙語，從零開始到進階：基礎語法、物件導向、SOLID、LINQ、非同步，以及各種架構的比較。' },
+      snowflake: { title: '分散式唯一 ID：Snowflake', description: '以 Minimal API 與垂直切片架構實作 Snowflake 演算法，並對照 IdGen 與第 7 版 GUID。' },
+      csharp: { title: 'C# 學習筆記（55 章）', description: '中英雙語，從零基礎到進階，涵蓋 LINQ、非同步、架構比較、ASP.NET Core、EF Core、測試與 Roslyn，各章附可執行範例。' },
     }),
     experience: [
       {
@@ -224,7 +227,7 @@ export default {
     summary: [
       'I am Gordon Hung, a Senior Software Development Engineer from Taichung, Taiwan, with more than 12 years of software development experience since 2013. I focus on .NET back-end development and I am looking for a Senior Backend Developer role. I am good at identifying, analysing and solving problems.',
       'At work I have led an event-driven architecture (EDA) that integrates records from multiple third parties, introduced OpenTelemetry for distributed tracing, logs and metrics, migrated projects to .NET 8 and then upgraded them to .NET 10, optimised MySQL queries and indexes and added unit tests. I also worked as a Lead SDE (管理9~12人). I have used SQL Server, MySQL, MariaDB, PostgreSQL, MongoDB, Redis, RabbitMQ and Kubernetes in production work.',
-      'I am keen on putting modern software architecture and cloud-native technology into practice, and I learn new technology by building runnable sample projects and sharing them: I maintain more than 40 public ghlearning repositories on GitHub, most of them upgraded to .NET 11 and built and tested with GitHub Actions.',
+      'I am keen on putting modern software architecture and cloud-native technology into practice, and I learn new technology by building runnable sample projects and sharing them: I maintain 47 public .NET 11 sample projects (sample-*) on GitHub, covering architecture, messaging, caching, observability and .NET Aspire. Each has English and Chinese documentation and is built and tested with GitHub Actions.',
     ],
     highlights: [
       { title: 'Architecture', text: 'Complete samples of Clean Architecture, DDD (entities, value objects, aggregate roots, domain events) and CQRS, both with MediatR and with hand-written handlers plus Scrutor decorators for logging and tracing.' },
@@ -232,7 +235,7 @@ export default {
       { title: 'Cloud native', text: 'Orchestrating MongoDB, MySQL, PostgreSQL, RabbitMQ, NATS and Redis with .NET Aspire; scaling, rolling restarts and HPAs through the official Kubernetes C# client; Docker and Helm.' },
       { title: 'Observability', text: 'OpenTelemetry (OTLP) traces, logs and metrics through a Collector to Jaeger, Tempo, Loki, Seq, Elasticsearch and Prometheus/Grafana, with Serilog, NLog and Sentry.' },
       { title: 'Quality & delivery', text: 'Unit tests with xUnit and NSubstitute; GitHub Actions builds and tests every change and produces coverage and JUnit reports.' },
-      { title: 'Knowledge sharing', text: 'A 33-chapter bilingual C# guide, from setting up the environment through LINQ and async to comparing three-layer, Clean Architecture, DDD and Vertical Slice designs.' },
+      { title: 'Knowledge sharing', text: 'A 55-chapter bilingual C# guide from zero to advanced, covering LINQ, async, architecture comparison, ASP.NET Core, EF Core, testing and Roslyn. Each chapter has a runnable example, and there are 12 benchmark projects.' },
     ],
     skillGroupLabels: {
       languages: 'Languages & frameworks',
@@ -255,7 +258,8 @@ export default {
       otel: { title: 'OpenTelemetry observability stack', description: 'A Docker Compose stack around the OpenTelemetry Collector: traces to Jaeger/Tempo, logs to Seq/Loki/Fluent Bit/Elasticsearch, monitored with Grafana, Prometheus and cAdvisor.' },
       k8s: { title: 'Kubernetes management API', description: 'Lists namespaces and pods, reads node and pod metrics, scales and restarts deployments, and creates or deletes HPAs with the official Kubernetes C# client.' },
       mq: { title: 'MassTransit + RabbitMQ patterns', description: 'Direct, fanout and topic exchanges, request/response, and incremental retries with a Fault<T> consumer for failed messages.' },
-      csharp: { title: 'C# learning notes (33 chapters)', description: 'Bilingual notes from zero to advanced: fundamentals, OOP, SOLID, LINQ, async and a comparison of architecture styles.' },
+      snowflake: { title: 'Distributed unique IDs: Snowflake', description: 'A Snowflake ID generator built with Minimal API and Vertical Slice Architecture, compared with IdGen and version 7 GUIDs.' },
+      csharp: { title: 'C# learning notes (55 chapters)', description: 'Bilingual notes from zero to advanced, covering LINQ, async, architecture comparison, ASP.NET Core, EF Core, testing and Roslyn. Each chapter has a runnable example.' },
     }),
     // Company names stay in Chinese, as written in Gordon's 104 resume.
     experience: [
